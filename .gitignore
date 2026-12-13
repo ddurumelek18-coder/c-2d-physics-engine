@@ -1,0 +1,13 @@
+# Derlenmis dosyalar
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# IDE ve sistem dosyalari
+.vscode/
+.DS_Store
+Thumbs.db
